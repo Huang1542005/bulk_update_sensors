@@ -1,0 +1,28 @@
+#remove the csv and xlsx files from the repository
+*.csv
+*.xlsx
+
+#remove the .env file from the repository
+**/.env
+.env.*
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Log
+*.log
+
+# IDE
+.vscode/
+.idea/
+
+.DS_Store
+Thumbs.db
+
+chromedriver*
+!.env.example
+auth_state.json
+logs/
